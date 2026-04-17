@@ -1,0 +1,408 @@
+/* ========================================
+   ESTILOS PRINCIPALES
+   ======================================== */
+
+/* Gradiente para el header */
+.bg-gradient-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+/* Logo y texto */
+.logo-text {
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Títulos de sección */
+.section-title {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    color: #333;
+    border-left: 5px solid #667eea;
+    padding-left: 15px;
+}
+
+/* ========================================
+   ESTILOS PARA LOGOS RECTANGULARES EN ESQUINAS
+   ======================================== */
+
+/* Contenedor de logos */
+.logo-container {
+    display: inline-flex;
+    align-items: center;
+}
+
+/* Logo estándar rectangular */
+.corner-logo {
+    width: 60px;
+    height: 50px;
+    object-fit: contain;
+    border-radius: 8px;  /* Esquinas ligeramente redondeadas */
+    background-color: white;
+    padding: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.corner-logo:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Logo completamente cuadrado/rectangular (sin redondeo) */
+.corner-logo-square {
+    width: 60px;
+    height: 50px;
+    object-fit: contain;
+    border-radius: 0;  /* Esquinas completamente rectas */
+    background-color: white;
+    padding: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.corner-logo-square:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Posicionamiento para logos flotantes */
+.position-relative {
+    position: relative;
+}
+
+.corner-logo-left {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+}
+
+.corner-logo-right {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+}
+
+/* Logo flotante rectangular */
+.floating-logo {
+    width: 70px;
+    height: 60px;
+    object-fit: contain;
+    border-radius: 10px;  /* Esquinas ligeramente redondeadas */
+    background-color: white;
+    padding: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+}
+
+.floating-logo:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* Logo flotante completamente rectangular (sin redondeo) */
+.floating-logo-square {
+    width: 70px;
+    height: 60px;
+    object-fit: contain;
+    border-radius: 0;  /* Sin redondeo */
+    background-color: white;
+    padding: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+}
+
+.floating-logo-square:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* Logo rectangular con borde decorativo */
+.rectangular-logo {
+    width: 80px;
+    height: 60px;
+    object-fit: contain;
+    border-radius: 0;
+    background: linear-gradient(135deg, #fff, #f8f9fa);
+    padding: 10px;
+    border: 2px solid #667eea;
+    transition: all 0.3s ease;
+}
+
+.rectangular-logo:hover {
+    transform: scale(1.05);
+    border-color: #ffd700;
+    box-shadow: 0 4px 12px rgba(102,126,234,0.3);
+}
+
+/* Logo estilo polaroid (rectangular con efecto foto) */
+.polaroid-logo {
+    width: 85px;
+    height: 70px;
+    object-fit: contain;
+    border-radius: 0;
+    background-color: white;
+    padding: 8px 8px 15px 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+.polaroid-logo:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+/* Logo premium rectangular */
+.corner-logo-premium {
+    width: 75px;
+    height: 60px;
+    object-fit: contain;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #fff, #f0f0f0);
+    padding: 8px;
+    border: 2px solid #ffd700;
+    box-shadow: 0 0 15px rgba(255,215,0,0.3);
+    transition: all 0.3s ease;
+}
+
+.corner-logo-premium:hover {
+    transform: scale(1.05) rotate(2deg);
+    box-shadow: 0 0 20px rgba(255,215,0,0.5);
+}
+
+/* ========================================
+   TARJETAS DE PRODUCTOS - IMÁGENES ADAPTABLES
+   ======================================== */
+.product-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15) !important;
+}
+
+/* Contenedor de imagen con tamaño fijo */
+.product-img-container {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    background-color: #f8f9fa;
+    position: relative;
+}
+
+.product-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    transition: transform 0.3s ease;
+    background-color: white;
+    padding: 10px;
+}
+
+/* Efecto zoom al hover */
+.product-card:hover .product-img {
+    transform: scale(1.05);
+}
+
+.product-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin: 10px 0;
+}
+
+.product-price {
+    font-size: 1.5rem;
+    color: #667eea;
+    font-weight: bold;
+}
+
+.price-old {
+    text-decoration: line-through;
+    color: #999;
+    font-size: 0.9rem;
+    margin-left: 10px;
+}
+
+/* ========================================
+   CARRITO DE COMPRAS - IMÁGENES ADAPTABLES
+   ======================================== */
+.cart-item {
+    transition: background-color 0.2s ease;
+}
+
+.cart-item:hover {
+    background-color: #f8f9fa;
+}
+
+/* Contenedor de imagen en carrito */
+.cart-item-img-container {
+    width: 60px;
+    height: 60px;
+    overflow: hidden;
+    border-radius: 8px;
+    margin-right: 15px;
+    background-color: #f8f9fa;
+    flex-shrink: 0;
+}
+
+.cart-item-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    background-color: white;
+    padding: 5px;
+}
+
+/* ========================================
+   BOTONES Y EFECTOS
+   ======================================== */
+.btn-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border: none;
+    transition: transform 0.2s;
+}
+
+.btn-primary:hover {
+    transform: scale(1.05);
+    filter: brightness(1.1);
+}
+
+/* ========================================
+   ICONOS SOCIALES
+   ======================================== */
+.social-icons a {
+    transition: transform 0.2s;
+    display: inline-block;
+}
+
+.social-icons a:hover {
+    transform: translateY(-3px);
+    color: #667eea !important;
+}
+
+/* ========================================
+   ANIMACIONES
+   ======================================== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.product-card {
+    animation: fadeIn 0.5s ease-out;
+}
+
+/* ========================================
+   ANIMACIÓN PARA NOTIFICACIONES
+   ======================================== */
+@keyframes slideInRight {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* ========================================
+   RESPONSIVE - AJUSTE DE IMÁGENES EN MÓVILES
+   ======================================== */
+@media (max-width: 768px) {
+    .section-title {
+        font-size: 1.4rem;
+    }
+    
+    .product-img-container {
+        height: 150px;
+    }
+    
+    .logo-text {
+        display: none;
+    }
+    
+    .cart-item-img-container {
+        width: 50px;
+        height: 50px;
+    }
+    
+    /* Ajustes de logos rectangulares en móviles */
+    .corner-logo, .corner-logo-square {
+        width: 45px;
+        height: 38px;
+        padding: 5px;
+    }
+    
+    .floating-logo, .floating-logo-square {
+        width: 50px;
+        height: 45px;
+        padding: 5px;
+    }
+    
+    .rectangular-logo {
+        width: 60px;
+        height: 45px;
+        padding: 5px;
+    }
+    
+    .polaroid-logo {
+        width: 65px;
+        height: 55px;
+        padding: 5px 5px 12px 5px;
+    }
+    
+    .corner-logo-premium {
+        width: 55px;
+        height: 45px;
+        padding: 5px;
+    }
+    
+    .corner-logo-left {
+        left: 5px;
+    }
+    
+    .corner-logo-right {
+        right: 5px;
+    }
+}
+
+/* ========================================
+   UTILIDADES PARA IMÁGENES
+   ======================================== */
+/* Para cualquier imagen que necesite ajuste automático */
+.img-fluid-custom {
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Placeholder mientras carga la imagen */
+.img-loading {
+    background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+    background-size: 200% 100%;
+    animation: loading 1.5s infinite;
+}
+
+@keyframes loading {
+    0% {
+        background-position: 200% 0;
+    }
+    100% {
+        background-position: -200% 0;
+    }
+}
